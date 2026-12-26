@@ -71,7 +71,6 @@ Para comunicar un fallo, indica las versiones, el paso que falla y las líneas r
 
 **Viztay** · Adaptación de Leonida Police, localización al español e integración experimental con Suspect.
 
-Derivado de [Florinida FR 0.7.0 de ItsMK1](https://github.com/ItsMK1/florinida-fr). Gracias a letilav0 y colaboradores de VISE, a los autores de ViceHook, a DutchxArms por CopHolster, a Proper por VIbrant y a los colaboradores del renderizador de ScriptHook VI.
 
 El código del proyecto base y las adaptaciones se ofrecen bajo [GPL-3.0-only](LICENSE). Las bibliotecas y los recursos de terceros conservan sus propios avisos y condiciones. Consulta los [créditos completos](src/policia/CREDITS.md), los [avisos de patrulla](src/policia/patrol/NOTICE.md) y la [documentación técnica](docs/DESARROLLO.md).
 
