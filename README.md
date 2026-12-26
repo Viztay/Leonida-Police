@@ -18,7 +18,7 @@ Se necesita [VIctory Suspect](https://github.com/DKSus17/Suspect/releases/tag/v2
 4. Si falta el puente ViceHook, aparece una segunda pregunta. Al aceptar, el instalador descarga el [paquete oficial de VISE 0.9.5 para Windows](https://github.com/letilav0/VISE/releases/tag/v0.9.5), coteja el SHA-256 con el publicado por GitHub y extrae únicamente `compat\ViceHook.dll`. Sin confirmación o sin una huella verificable, se detiene. Si ya hay un puente compatible, no realiza la descarga.
 5. Arranca Suspect de nuevo. En modo libre, cierra el teléfono y el menú de VISE. Pulsa **T → Policía de Key Lento → Entrar de servicio** y elige un indicativo.
 
-La ruta predeterminada es `%LOCALAPPDATA%\VIctorySuspect\versions\v2.0.1`. Si moviste el motor, abre PowerShell en la carpeta extraída y usa `.\Suspect.ps1 -Modo Instalar -Ruta 'D:\Suspect\versions\v2.0.1'` con tu ruta real. Si Windows bloquea los scripts, consulta la [instalación manual](docs/MANUAL.md).
+La ruta predeterminada es `%LOCALAPPDATA%\VIctorySuspect\versions\`. Si moviste el motor, abre PowerShell en la carpeta extraída y usa `.\Suspect.ps1 -Modo Instalar -Ruta 'D:\Suspect\versions\'` con tu ruta real. Si Windows bloquea los scripts, consulta la [instalación manual](docs/MANUAL.md).
 
 **No mezcles instalaciones.** Esta edición utiliza `plugins\LeonidaPolice.asi` y una carpeta independiente `LeonidaPolice` al lado de `vise_core.dll`. Conserva los archivos de LMB en su propia instalación. No copies otra versión de VISE, ni renombres la DLL como ASI. No necesitas crear `mods` ni cambiar `scripts`.
 
