@@ -10,7 +10,7 @@ Entra de servicio en Key Lento desde la radio portátil, elige indicativo y atie
 
 ## Instalación
 
-Se necesita [VIctory Suspect 2.0.1](https://github.com/DKSus17/Suspect/releases/tag/v2.0.1) con **VISE 0.9.5**, el juego **1.0.2.1** y Windows PowerShell 5.1 de 64 bits. No necesitas Python ni Visual Studio para jugar.
+Se necesita [VIctory Suspect](https://github.com/DKSus17/Suspect/releases/tag/v2.0.1) con **VISE 0.9.5**, el juego **1.0.2.1** y Windows PowerShell 5.1 de 64 bits. No necesitas Python ni Visual Studio para jugar.
 
 1. En el launcher, selecciona el motor **2.0.1** y activa VISE. Entra en modo historia, comprueba que **Insert** abre el menú y cierra el juego y el launcher. Esta primera sesión genera el registro que lee el instalador.
 2. En **Releases**, descarga `LeonidaPolice-Suspect-0.7.0-suspect.1.zip`. Haz clic derecho en el ZIP y elige **Extraer todo** en una carpeta fuera del juego.
