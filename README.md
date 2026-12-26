@@ -74,4 +74,3 @@ Para comunicar un fallo, indica las versiones, el paso que falla y las líneas r
 
 El código del proyecto base y las adaptaciones se ofrecen bajo [GPL-3.0-only](LICENSE). Las bibliotecas y los recursos de terceros conservan sus propios avisos y condiciones. Consulta los [créditos completos](src/policia/CREDITS.md), los [avisos de patrulla](src/policia/patrol/NOTICE.md) y la [documentación técnica](docs/DESARROLLO.md).
 
-El paquete no contiene el juego, el launcher ni una distribución completa de VISE. Proyecto de la comunidad sin afiliación oficial con Rockstar Games.
