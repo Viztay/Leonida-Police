@@ -1,0 +1,10 @@
+work/
+out/
+.vs/
+**/*.log
+*.sqlite3*
+*.bak
+*.previous
+*.pending
+*.zip
+__pycache__/

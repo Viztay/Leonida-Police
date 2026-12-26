@@ -1,0 +1,12 @@
+* -text
+*.md text eol=lf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+*.sh text eol=lf
+*.py text eol=lf
+*.ini -text
+*.asi binary
+*.dll binary
+*.renderer binary
+*.png binary
+*.pcm binary
